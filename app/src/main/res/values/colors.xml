@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Dark Background Colors -->
+    <color name="bg_primary">#0D0F14</color>
+    <color name="bg_secondary">#151820</color>
+    <color name="bg_card">#1C1F2E</color>
+    <color name="bg_card_dark">#12141C</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_teal">#00D4AA</color>
+    <color name="accent_teal_dark">#00A884</color>
+    <color name="accent_blue">#4A9EFF</color>
+    <color name="accent_purple">#7C5CBF</color>
+    <color name="accent_orange">#FF6B35</color>
+    <color name="accent_pink">#FF4D8D</color>
+
+    <!-- Category Colors -->
+    <color name="cat_python">#3776AB</color>
+    <color name="cat_cpp">#00599C</color>
+    <color name="cat_kotlin">#7F52FF</color>
+    <color name="cat_sql">#F29111</color>
+    <color name="cat_android">#3DDC84</color>
+    <color name="cat_java">#ED8B00</color>
+    <color name="cat_web">#E34F26</color>
+    <color name="cat_dsa">#FF4D8D</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B8CC</color>
+    <color name="text_hint">#6B7280</color>
+    <color name="text_accent">#00D4AA</color>
+
+    <!-- UI Colors -->
+    <color name="divider">#1E2235</color>
+    <color name="ripple">#1A00D4AA</color>
+    <color name="star_color">#FFD700</color>
+    <color name="progress_bg">#1E2235</color>
+
+    <!-- Status Bar -->
+    <color name="status_bar">#0D0F14</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

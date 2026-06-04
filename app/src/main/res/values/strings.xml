@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FolioHub</string>
+    <string name="tagline">Your Digital Tech Library</string>
+    <string name="search_hint">Search books, authors, topics…</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_explore">Explore</string>
+    <string name="tab_library">Library</string>
+    <string name="tab_profile">Profile</string>
+    <string name="download">Download PDF</string>
+    <string name="downloading">Downloading…</string>
+    <string name="downloaded">Downloaded</string>
+    <string name="free">FREE</string>
+    <string name="read_now">Read Now</string>
+    <string name="see_all">See All</string>
+    <string name="featured">Featured</string>
+    <string name="trending">Trending Now</string>
+    <string name="categories">Categories</string>
+    <string name="my_library">My Library</string>
+    <string name="no_downloads">No downloads yet</string>
+</resources>
